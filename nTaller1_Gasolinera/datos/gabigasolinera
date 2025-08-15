@@ -1,0 +1,13 @@
+tipo:diesel:260000:87.0
+tipo:acpm:16000:78.0
+tipo:extra:30000:89.0
+tipo:corriente:20000:100.0
+surtidor:carolina:diesel:0.0:acpm:0.0:extra:0.0:corriente:0.0
+surtidor:gabriela:diesel:0.0:acpm:0.0:extra:0.0:corriente:0.0
+surtidor:javier:diesel:0.0:acpm:0.0:extra:0.0:corriente:0.0
+surtidor:carlos:diesel:0.0:acpm:0.0:extra:0.0:corriente:0.0
+empleado:carlos:0
+empleado:carolina:0
+empleado:gabriela:0
+empleado:javier:0
+empleado:maria:0
